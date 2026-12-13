@@ -1,5 +1,5 @@
 # CS Utility Mod
-Bir oyun modu ve arkasındaki Ar-Ge çalışması. Hedef oyun ve ilk özellik: TBD.
+CS2 resmi haritaları için bomba pratiği rehberleri ve paylaşılacak atış videoları.
 
 English: [README.md](README.md)
 

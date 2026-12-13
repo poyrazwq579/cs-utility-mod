@@ -1,25 +1,27 @@
 # HANDOFF — CS Utility Mod
-**Güncelleme:** 2026-12-13 20:22 · **Güncelleyen:** Claude Code
+**Güncelleme:** 2026-12-13 23:06 · **Güncelleyen:** Claude Code
 
 ## Durum (1-2 cümle)
-Proje başlatıldı, iskelet hazır. Mod kodu yok.
+Hedef: resmi ranked haritalar için Türkçe bomba rehberi ve videolar. Altyapı önerildi (ADR-0003), henüz rehber dosyası yok.
 
 ## Son yapılanlar
-- Proje iskeleti oluşturuldu (software + research)
+- CS2 Workshop Tools kuruldu, cs_script ve harita rehberi Dust2'de denendi
+- cs2util.com/dust2 incelendi (research/notes/2026-12-13-official-maps-guides.md)
+- kalkanozgur depoya katıldı (yazma izni)
 
 ## Açık sorun / blokaj
-- Yok
+- `annotation_create` hedef (`destination`) düğümünü oluşturmadı, nedeni bilinmiyor
 
 ## Açık sorular
-- Hedef oyun hangisi, mod ilk sürümde ne yapacak?
+- Ortağın ADR-0003 hakkındaki görüşü (PR #1)
 
 ## Yapılacaklar
-- [ ] docs/requirements.md doldur
+- [ ] İlk smoke'u üç düğümüyle kaydet
 
 ## Sıradaki adımlar (sırayla)
-1. Hedef oyunu ve ilk özelliği seç
-2. docs/requirements.md doldur
-3. Mod altyapısını araştır (research/notes/), kararı ADR-0002 olarak yaz
+1. Dust2'de bir smoke'u `main`, `aim_target` ve `destination` ile kaydet
+2. Rehberi araç modu olmadan normal CS2'de yükle, ADR-0003 durumunu güncelle
+3. Kalan 4 smoke'u seç ve kaydet
 
 ## Dokunma
 - `CLAUDE-RULES.md` (ortak kopya)
@@ -29,10 +31,11 @@ Proje başlatıldı, iskelet hazır. Mod kodu yok.
 - `docs/requirements.md` — gereksinimler
 
 ## Doğrulama
-- Derle/çalıştır: TBD
+- Oyunda: `sv_allow_annotations_access_level 2`, sonra `annotation_load <ad>`
 
 ## Kısıtlar / kararlar
-- TBD
+- Rehber başına 300 not (çevrimiçi 30), bir atış en fazla 3 not
+- cs2util.com içeriği kopyalanmaz
 
 ---
 ## Geri dönüş (Claude Code'a döndüğünde)

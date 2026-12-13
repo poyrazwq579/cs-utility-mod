@@ -1,5 +1,5 @@
 # CS Utility Mod
-A game mod, developed together with the research behind it. Target game and first feature: TBD.
+Nade practice guides for the official CS2 maps, plus videos of the throws to share.
 
 Türkçe: [README.tr.md](README.tr.md)
 
