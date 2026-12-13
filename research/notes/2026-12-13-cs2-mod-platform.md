@@ -26,8 +26,8 @@ SwiftlyS2 ve ModSharp da var (C#); CounterStrikeSharp eklentileriyle uyumlu değ
 
 ## Açık sorular
 - cs_script resmi haritalarda (ör. Mirage) yerel sunucuda çalışıyor mu?
-- `SetSaveData` verisi oyun kapanınca kalıyor mu, boyut sınırı ne?
-- MatchZy'nin yapmadığı ne yapacağız?
+- `SetSaveData` diske yazıyor (API açıklaması, "experimental"); boyut sınırı bilinmiyor.
+- API'de bombanın patlama olayı yok. Plan: `OnGrenadeThrow` ile bombayı yakala, `SetThink` ile durana kadar konumunu izle. Oyunda denenecek.
 
 ## Kaynaklar
 - https://totalcsgo.com/commands/svrethrowlastgrenade

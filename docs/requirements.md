@@ -1,18 +1,22 @@
 # Gereksinimler
 
 ## Amaç
-CS2 için bir ısınma haritası: oynamadan önce pratik yapmak ve buradan çıkan videoları YouTube, Instagram ve TikTok'ta paylaşmak.
+CS2 için bir ısınma haritası: oynamadan önce bomba pratiği yapmak ve buradan çıkan videoları YouTube, Instagram ve TikTok'ta paylaşmak.
 
-## Fonksiyonel gereksinimler
+## İlk sürüm: smoke hedefi
 - Harita yerel sunucuda, ek sunucu kurmadan açılır.
-- İlk sürümün içeriği: TBD (bomba mı, nişan mı)
-- Görüntü videoya uygun olur: yatay (YouTube) ve dikey (Instagram, TikTok) kırpmada okunur.
+- Tek oda: bir atış noktası, yerde işaretli bir hedef.
+- Oyuncu smoke atar; bomba durunca hedefe uzaklığı ekranda yazar.
+- Uzaklık sınırın altındaysa "isabet" sayılır. Sınır: TBD (oyunda deneyerek seçilecek).
+- Smoke bitmez, yeniden atmak için beklemek gerekmez.
 
-## Kapsam dışı (şimdilik)
+## Sonraki sürümlere bırakılanlar
+- Flash ve molotof, birden fazla hedef, atış kaydetme, skor geçmişi.
+- Dikey video (Instagram, TikTok) için sahne düzeni.
+
+## Kapsam dışı
 - Videoların otomatik yüklenmesi; paylaşım elle yapılır.
 
-## Ar-Ge soruları
-- research/notes/2026-12-13-cs2-mod-platform.md > Açık sorular
-
 ## Kabul kriterleri
-TBD
+- Hedefin üstüne atılan smoke "isabet", uzağa atılan "ıska" yazar.
+- Art arda 10 atışta script hata vermez.
