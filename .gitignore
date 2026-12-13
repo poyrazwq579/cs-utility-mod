@@ -16,3 +16,9 @@ __pycache__/
 
 # kurulum paketi; açılmış hali .claude/skills içinde
 *.skill
+
+# .NET
+bin/
+obj/
+*.user
+.vs/

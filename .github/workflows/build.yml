@@ -1,0 +1,27 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build
+        run: dotnet build software/src/cs-utility-mod/CsUtilityMod.csproj -c Release -warnaserror- | tee build.log
+      - name: Resolved CounterStrikeSharp.API version
+        run: dotnet list software/src/cs-utility-mod/CsUtilityMod.csproj package
+      - name: Package
+        run: |
+          mkdir -p dist/addons/counterstrikesharp/plugins/CsUtilityMod
+          cp software/src/cs-utility-mod/bin/Release/net8.0/CsUtilityMod.* dist/addons/counterstrikesharp/plugins/CsUtilityMod/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CsUtilityMod
+          path: dist/
