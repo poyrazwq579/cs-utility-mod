@@ -1,0 +1,18 @@
+# common
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+.env
+_handoff_pack.md
+*.local.*
+secrets.*
+
+# software
+__pycache__/
+*.pyc
+.venv/
+
+# kurulum paketi; açılmış hali .claude/skills içinde
+*.skill
