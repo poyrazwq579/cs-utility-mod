@@ -1,5 +1,5 @@
 # HANDOFF — CS Utility Mod
-**Güncelleme:** 2026-12-13 22:15 · **Güncelleyen:** Claude (bulut oturumu)
+**Güncelleme:** 2026-12-13 22:30 · **Güncelleyen:** Claude (bulut oturumu)
 
 ## Durum (1-2 cümle)
 CS2 / CounterStrikeSharp eklentisi v0.1.0 iskeleti yazıldı (F1–F3 temel komutlar). Henüz derlenmedi ve sunucuda test edilmedi.
@@ -11,6 +11,14 @@ CS2 / CounterStrikeSharp eklentisi v0.1.0 iskeleti yazıldı (F1–F3 temel komu
 
 ## Açık sorun / blokaj
 - Derleme doğrulanmadı (bulut oturumunda NuGet kapalı)
+- `feat/plugin-skeleton` dalı (3 commit) **henüz GitHub'da değil**: Claude bulut oturumu bu repoya push edemiyor (poyrazwq579 hesabında Claude GitHub App yok). Dal, kullanıcıya `cs-utility-mod-v0.1.0.bundle` olarak gönderildi.
+
+## PR'ı açmak (PC'den, Claude Code ile)
+```
+git -C <repo> fetch <bundle-yolu> feat/plugin-skeleton:feat/plugin-skeleton
+git -C <repo> push -u origin feat/plugin-skeleton
+gh pr create --base main --head feat/plugin-skeleton --title "feat(mod): CS2 CounterStrikeSharp plugin skeleton v0.1.0" --body-file docs/pr/0001-plugin-skeleton.md
+```
 
 ## Açık sorular
 - Test sunucusu Linux mu Windows mu, nerede çalışacak?
@@ -24,9 +32,10 @@ CS2 / CounterStrikeSharp eklentisi v0.1.0 iskeleti yazıldı (F1–F3 temel komu
 - [ ] ADR-0002'yi iki geliştirici onaylayınca Kabul yap
 
 ## Sıradaki adımlar (sırayla)
-1. İlk derleme (CI veya yerel), API uyumsuzluklarını düzelt
-2. Test sunucusunda !prac → bomba at → !back → !lsave / !lineups akışını dene
-3. Rethrow için Ar-Ge notu (`research/notes/`)
+1. Dalı push et + PR aç (yukarıdaki komutlar); CI ilk derlemeyi yapar
+2. İlk derleme (CI veya yerel), API uyumsuzluklarını düzelt
+3. Test sunucusunda !prac → bomba at → !back → !lsave / !lineups akışını dene
+4. Rethrow için Ar-Ge notu (`research/notes/`)
 
 ## Dokunma
 - `CLAUDE-RULES.md` (ortak kopya)
