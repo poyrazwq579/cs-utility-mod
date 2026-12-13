@@ -1,25 +1,26 @@
 # HANDOFF — CS Utility Mod
-**Güncelleme:** 2026-12-13 20:22 · **Güncelleyen:** Claude Code
+**Güncelleme:** 2026-12-13 21:09 · **Güncelleyen:** Claude Code
 
 ## Durum (1-2 cümle)
-Proje başlatıldı, iskelet hazır. Mod kodu yok.
+Hedef CS2 ısınma haritası ve video. Altyapı önerildi (ADR-0002), mod kodu yok.
 
 ## Son yapılanlar
-- Proje iskeleti oluşturuldu (software + research)
+- Public GitHub deposu açıldı, CS2 altyapı araştırması yazıldı
 
 ## Açık sorun / blokaj
 - Yok
 
 ## Açık sorular
-- Hedef oyun hangisi, mod ilk sürümde ne yapacak?
+- İlk sürüm bomba mı, nişan mı?
+- Ortağın GitHub kullanıcı adı (davet ertelendi)
 
 ## Yapılacaklar
-- [ ] docs/requirements.md doldur
+- [ ] CS2 Workshop Tools kur
 
 ## Sıradaki adımlar (sırayla)
-1. Hedef oyunu ve ilk özelliği seç
-2. docs/requirements.md doldur
-3. Mod altyapısını araştır (research/notes/), kararı ADR-0002 olarak yaz
+1. CS2 Workshop Tools kur
+2. Boş haritada cs_script dene, ADR-0002 durumunu güncelle
+3. İlk sürümün içeriğini seç, docs/requirements.md tamamla
 
 ## Dokunma
 - `CLAUDE-RULES.md` (ortak kopya)

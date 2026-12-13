@@ -1,5 +1,5 @@
 # CS Utility Mod
-Bir oyun modu ve arkasındaki Ar-Ge çalışması. Hedef oyun ve ilk özellik: TBD.
+Pratik yapmak ve paylaşılacak videolar çekmek için bir CS2 ısınma haritası.
 
 English: [README.md](README.md)
 

@@ -1,5 +1,5 @@
 # CS Utility Mod
-A game mod, developed together with the research behind it. Target game and first feature: TBD.
+A CS2 warm-up map for practice and for recording videos to share.
 
 Türkçe: [README.tr.md](README.tr.md)
 
