@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- CSS eklenti klasörü ve dll adı aynı olmalı: plugins/CsUtilityMod/CsUtilityMod.dll -->
+    <AssemblyName>CsUtilityMod</AssemblyName>
+    <RootNamespace>CsUtilityMod</RootNamespace>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Sürüm ilk başarılı build'de sabitlenecek (ADR-0002). Runtime sunucuda CSS ile gelir. -->
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.*">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
