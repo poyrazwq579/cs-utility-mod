@@ -1,5 +1,5 @@
 # HANDOFF — CS Utility Mod
-**Güncelleme:** 2026-12-13 23:01 · **Güncelleyen:** Claude Code
+**Güncelleme:** 2026-12-13 23:06 · **Güncelleyen:** Claude Code
 
 ## Durum (1-2 cümle)
 Hedef: resmi ranked haritalar için Türkçe bomba rehberi ve videolar. Altyapı önerildi (ADR-0003), henüz rehber dosyası yok.
@@ -13,7 +13,7 @@ Hedef: resmi ranked haritalar için Türkçe bomba rehberi ve videolar. Altyapı
 - `annotation_create` hedef (`destination`) düğümünü oluşturmadı, nedeni bilinmiyor
 
 ## Açık sorular
-- ADR-0003 ve ilk sürüm (Dust2, 5 smoke) kabul mü?
+- Ortağın ADR-0003 hakkındaki görüşü (PR #1)
 
 ## Yapılacaklar
 - [ ] İlk smoke'u üç düğümüyle kaydet

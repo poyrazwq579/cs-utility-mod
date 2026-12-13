@@ -3,7 +3,7 @@
 ## Amaç
 CS2'nin resmi ranked haritalarında bomba pratiği için Türkçe bir rehber hazırlamak ve atışların videolarını YouTube, Instagram ve TikTok'ta paylaşmak.
 
-## İlk sürüm (öneri): Dust2, 5 smoke
+## İlk sürüm: Dust2, 5 smoke
 - CS2'nin kendi harita rehberi sistemi kullanılır (ADR-0003), kod yazılmaz.
 - Her atışta durulacak yer, nişan noktası, hedef, Türkçe ad ve kısa tarif bulunur.
 - İsabeti oyun ölçer (`DistanceThreshold`).
