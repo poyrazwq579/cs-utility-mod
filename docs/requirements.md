@@ -1,22 +1,22 @@
 # Gereksinimler
 
 ## Amaç
-CS2 için bir ısınma haritası: oynamadan önce bomba pratiği yapmak ve buradan çıkan videoları YouTube, Instagram ve TikTok'ta paylaşmak.
+CS2'nin resmi ranked haritalarında bomba pratiği için Türkçe bir rehber hazırlamak ve atışların videolarını YouTube, Instagram ve TikTok'ta paylaşmak.
 
-## İlk sürüm: smoke hedefi
-- Harita yerel sunucuda, ek sunucu kurmadan açılır.
-- Tek oda: bir atış noktası, yerde işaretli bir hedef.
-- Oyuncu smoke atar; bomba durunca hedefe uzaklığı ekranda yazar.
-- Uzaklık sınırın altındaysa "isabet" sayılır. Sınır: TBD (oyunda deneyerek seçilecek).
-- Smoke bitmez, yeniden atmak için beklemek gerekmez.
+## İlk sürüm (öneri): Dust2, 5 smoke
+- CS2'nin kendi harita rehberi sistemi kullanılır (ADR-0003), kod yazılmaz.
+- Her atışta durulacak yer, nişan noktası, hedef, Türkçe ad ve kısa tarif bulunur.
+- İsabeti oyun ölçer (`DistanceThreshold`).
+- Atışlar oyunda kendimiz yapılıp kaydedilir; başka sitelerin metni, görseli, videosu ve koordinatları kopyalanmaz.
 
 ## Sonraki sürümlere bırakılanlar
-- Flash ve molotof, birden fazla hedef, atış kaydetme, skor geçmişi.
-- Dikey video (Instagram, TikTok) için sahne düzeni.
+- Flash ve molotof, diğer haritalar, skor geçmişi.
+- Dikey video (Instagram, TikTok) için çekim düzeni.
 
 ## Kapsam dışı
 - Videoların otomatik yüklenmesi; paylaşım elle yapılır.
+- Ranked maçın içinde çalışan herhangi bir araç; yalnızca antrenman.
 
 ## Kabul kriterleri
-- Hedefin üstüne atılan smoke "isabet", uzağa atılan "ıska" yazar.
-- Art arda 10 atışta script hata vermez.
+- Rehber, araç modu olmadan normal CS2 antrenmanında yüklenir.
+- Tarife uyarak yapılan her atış, 3 denemenin en az 2'sinde hedefe düşer.

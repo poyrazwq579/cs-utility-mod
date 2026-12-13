@@ -1,5 +1,5 @@
 # CS Utility Mod
-A CS2 warm-up map for practice and for recording videos to share.
+Nade practice guides for the official CS2 maps, plus videos of the throws to share.
 
 Türkçe: [README.tr.md](README.tr.md)
 

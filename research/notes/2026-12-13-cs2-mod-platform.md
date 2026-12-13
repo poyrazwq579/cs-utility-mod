@@ -24,10 +24,11 @@ Güncelleme: hedef ısınma haritası olarak netleşti. Kendi haritamızda cs_sc
 
 SwiftlyS2 ve ModSharp da var (C#); CounterStrikeSharp eklentileriyle uyumlu değiller, ekosistemleri daha küçük.
 
-## Açık sorular
-- cs_script resmi haritalarda (ör. Mirage) yerel sunucuda çalışıyor mu?
-- `SetSaveData` diske yazıyor (API açıklaması, "experimental"); boyut sınırı bilinmiyor.
-- API'de bombanın patlama olayı yok. Plan: `OnGrenadeThrow` ile bombayı yakala, `SetThink` ile durana kadar konumunu izle. Oyunda denenecek.
+## Sonradan cevaplananlar
+Ayrıntı: 2026-12-13-official-maps-guides.md
+- cs_script resmi haritada (Dust2) araç modunda çalışıyor.
+- `OnGrenadeThrow` + `SetThink` ile bomba izleme çalışıyor.
+- `SetSaveData` yerel addon'da diske yazamadı.
 
 ## Kaynaklar
 - https://totalcsgo.com/commands/svrethrowlastgrenade

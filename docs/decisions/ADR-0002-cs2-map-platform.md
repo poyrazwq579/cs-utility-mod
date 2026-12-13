@@ -1,6 +1,6 @@
 # ADR-0002: CS2 haritası ve cs_script
 - Tarih: 2026-12-13
-- Durum: Önerildi
+- Durum: Yerini aldı (ADR-0003: resmi haritalar kullanılacak)
 ## Bağlam
 Hedef bir CS2 ısınma haritası ve ondan video üretmek. Seçenekler: research/notes/2026-12-13-cs2-mod-platform.md
 ## Karar

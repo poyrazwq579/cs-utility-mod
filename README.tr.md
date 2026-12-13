@@ -1,5 +1,5 @@
 # CS Utility Mod
-Pratik yapmak ve paylaşılacak videolar çekmek için bir CS2 ısınma haritası.
+CS2 resmi haritaları için bomba pratiği rehberleri ve paylaşılacak atış videoları.
 
 English: [README.md](README.md)
 
